@@ -1,19 +1,36 @@
 Device:		Fairphone 4 (FP4)
 Build type:	Unofficial
-Latest build:	crDroid 12.14 (2026-11-18)
+Build version:	crDroid 12.14 (2026-12-02)
+AOSP patch:	2026-11-01
+Vendor patch:	2026-10-05
+
+Exact source state: see manifest-YYYYMMDD.xml attached to the release
+
+=== 2026/12/02 ===
+
+General
+- Bump kernel source to LineageOS 24.0 to get latest kernel fixes
+   (23.2 seems to be EOL, 24.0 works fine so far. if there are any issue, I will try to fix them)
+- Common usage tested (telephony, bluetooth, nfc, wifi, VoLTE/VoWiFi, ...)
+- Bump vendor patches straight from latest Fairphone OS release
+   (Looks like no mandantory changes happened)
+- Did some cherry picking at device tree, small fix about A2DP and GSI-AVB keys
+
+Known issues
+- Pocket mode keeps the proximity sensor active while the screen is off (disabled by default) which increases stand-by battery drain!
+- Every known issue in LineageOS and crDroid (check them first in case of issues!)
+
+
+=== 2026/11/18 crDroid 12.14 ===
 AOSP patch:	2026-11-01
 Vendor patch:	2026-09-05
 
-For further information, look at manifest-YYYYMMDD.xml file
-
-=== 2026/11/18 crDroid 12.14 ===
-
-	* general
+General
 - Initial unofficial build
 - Common usage tested (telephony, bluetooth, nfc, wifi, VoLTE/VoWiFi, ...)
 - Added updater overlay so no need to manually download and install OTAs
 
-	* known issues
+Known issues
 - Pocket mode keeps the proximity sensor active while the screen is off (disabled by default, pocket_judge=0)
 - Every known issue in LineageOS and crDroid (check them first in case of issues!)
 
