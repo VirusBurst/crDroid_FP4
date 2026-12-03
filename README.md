@@ -11,7 +11,6 @@ Disclaimer
 
 I am not responsible for any damage you made to your device
 You have been warned
-Your warranty is also void now!
 ```
 
 
@@ -26,17 +25,20 @@ Install steps can be found on LineageOS device page [https://wiki.lineageos.org/
 
 **Sources:**  
 ROM: [https://github.com/crdroidandroid](https://github.com/crdroidandroid)  
-DeviceTree: [https://github.com/LineageOS/android_device_fairphone_FP4/tree/lineage-23.2](https://github.com/LineageOS/android_device_fairphone_FP4/tree/lineage-23.2)  
-Kernel: [https://github.com/LineageOS/android_kernel_fairphone_sm7225/tree/lineage-23.2](https://github.com/LineageOS/android_kernel_fairphone_sm7225/tree/lineage-23.2)  
-Vendor: [https://github.com/TheMuppets/proprietary_vendor_fairphone_FP4/tree/lineage-23.2](https://github.com/TheMuppets/proprietary_vendor_fairphone_FP4/tree/lineage-23.2)
+DeviceTree: [https://github.com/LineageOS/android_device_fairphone_FP4/tree/lineage-23.2](https://github.com/LineageOS/android_device_fairphone_FP4/tree/lineage-23.2) and [https://github.com/VirusBurst/android_device_fairphone_FP4/tree/crDroid-16](https://github.com/VirusBurst/android_device_fairphone_FP4/tree/crDroid-16)  
+Kernel: [https://github.com/LineageOS/android_kernel_fairphone_sm7225/tree/lineage-24.0](https://github.com/LineageOS/android_kernel_fairphone_sm7225/tree/lineage-24.0)  
+Vendor: [https://github.com/TheMuppets/proprietary_vendor_fairphone_FP4/tree/lineage-23.2](https://github.com/TheMuppets/proprietary_vendor_fairphone_FP4/tree/lineage-23.2) and [https://github.com/VirusBurst/proprietary_vendor_fairphone_FP4_own](https://github.com/VirusBurst/proprietary_vendor_fairphone_FP4_own)  
 
 **Download:**  
-ROM w/ changelogs: [https://github.com/VirusBurst/crDroid_FP4/releases](https://github.com/VirusBurst/crDroid_FP4/releases)
+ROM w/ changelogs: [https://github.com/VirusBurst/crDroid_FP4/releases](https://github.com/VirusBurst/crDroid_FP4/releases)  
+GApps: MindTheGapps or BitGApps for more choices (choose your set, ARM64 and Android 16)  
+microG: microGPlus (from BitGApps, choose your set and flash)
 
 **Known issues:**  
 - Pocket mode drains battery:  
    When enabled, crDroid's PocketService keeps the proximity sensor active while the screen is off.  
    Pocket mode is disabled by default (pocket_judge=0); enabling it will noticeably increase standby drain.
+- Every known issue in LineageOS and crDroid (check them first in case of issues!)
 
 [Visit official website @ crDroid.net](https://crdroid.net)  
 [Donate to help our team pay server costs](https://crdroid.net/donate)  
