@@ -31,8 +31,8 @@ Vendor: [https://github.com/TheMuppets/proprietary_vendor_fairphone_FP4/tree/lin
 
 **Download:**  
 ROM w/ changelogs: [https://github.com/VirusBurst/crDroid_FP4/releases](https://github.com/VirusBurst/crDroid_FP4/releases)  
-GApps: MindTheGapps or BitGApps for more choices (choose your set, ARM64 and Android 16)  
-microG: microGPlus (from BitGApps, choose your set and flash)
+GApps: [MindTheGapps](https://github.com/MindTheGapps/16.0.0-arm64/releases/latest) or [BitGApps](https://bitgapps.io/) for more choices (choose your set, ARM64 and Android 16)  
+microG: [microGPlus](https://bitgapps.io/extra) (from BitGApps, choose your set and flash)
 
 **Known issues:**  
 - Pocket mode drains battery:  
