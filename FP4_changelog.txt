@@ -1,12 +1,27 @@
 Device:		Fairphone 4 (FP4)
 Build type:	Unofficial
-Build version:	crDroid 12.14 (2026-12-02)
+Build version:	crDroid 12.14 (2026-12-17)
 AOSP patch:	2026-11-01
 Vendor patch:	2026-10-05
 
 Exact source state: see manifest-YYYYMMDD.xml attached to the release
 
+=== 2026/12/17 ===
+
+General
+- Latest LineageOS 24.0 kernel
+- No changes in vendor or AOSP security
+   LineageOS have already the December 2027 AOSP patches, crDroid is not ready yet
+   I think it will be released next week, I'm so sorry :(
+
+Known issues
+- Pocket mode keeps the proximity sensor active while the screen is off (disabled by default) which increases stand-by battery drain!
+- Every known issue in LineageOS and crDroid (check them first in case of issues!)
+
+
 === 2026/12/02 ===
+AOSP patch:	2026-11-01
+Vendor patch:	2026-10-05
 
 General
 - Bump kernel source to LineageOS 24.0 to get latest kernel fixes
