@@ -11,7 +11,7 @@
       "sha256": "8891c7ec36d70d33f1e4a4bd03a5ea62246e15d462b244f28bc49015b696ecfd",
       "size": 1449332863,
       "version": "12.14",
-      "os_patch_level": "2026-11-01",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 36,
       "buildtype": "Unofficial",
       "forum": "",
@@ -22,9 +22,9 @@
       "recovery": "",
       "paypal": "",
       "telegram": "",
-      "dt": "https://github.com/VirusBurst/android_device_fairphone_FP4/tree/lineage-23.2",
+      "dt": "https://github.com/VirusBurst/android_device_fairphone_FP4/tree/crDroid-16",
       "common-dt": "",
-      "kernel": "https://github.com/VirusBurst/android_kernel_fairphone_sm7225/tree/lineage-23.2"
+      "kernel": "https://github.com/VirusBurst/android_kernel_fairphone_sm7225/tree/lineage-24.0"
     }
   ]
 }
